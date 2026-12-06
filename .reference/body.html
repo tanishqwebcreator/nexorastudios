@@ -1,0 +1,1386 @@
+<div class="page-wrapper is-home">
+<div class="global-styles">
+<div class="style-overrides w-embed">
+<style>
+/* Focus state style for keyboard navigation for the focusable elements */
+*[tabindex]:focus-visible,
+  input[type="file"]:focus-visible {
+   outline: 0.125rem solid #4d65ff;
+   outline-offset: 0.125rem;
+}
+
+/* Get rid of top margin on first element in any rich text element */
+.w-richtext > :not(div):first-child, .w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+/* Get rid of bottom margin on last element in any rich text element */
+.w-richtext>:last-child, .w-richtext ol li:last-child, .w-richtext ul li:last-child {
+	margin-bottom: 0 !important;
+}
+
+/* Prevent all click and hover interaction with an element */
+.pointer-events-off {
+	pointer-events: none;
+}
+
+/* Enables all click and hover interaction with an element */
+.pointer-events-on {
+  pointer-events: auto;
+}
+
+/* Create a class of .div-square which maintains a 1:1 dimension of a div */
+.div-square::after {
+	content: "";
+	display: block;
+	padding-bottom: 100%;
+}
+
+/* Make sure containers never lose their center alignment */
+.container-medium,.container-small, .container-large {
+	margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+
+/* Apply "..." after 3 lines of text */
+.text-style-3lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+}
+
+/* Apply "..." after 2 lines of text */
+.text-style-2lines {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-line-clamp: 2;
+	-webkit-box-orient: vertical;
+}
+
+/* Adds inline flex display */
+.display-inlineflex {
+  display: inline-flex;
+}
+
+/* These classes are never overwritten */
+.hide {
+  display: none !important;
+}
+
+/* Remove default Webflow chevron from form select */
+select{
+  -webkit-appearance:none;
+}
+
+
+@media screen and (max-width: 991px) {
+    .hide, .hide-tablet {
+        display: none !important;
+    }
+}
+  @media screen and (max-width: 767px) {
+    .hide-mobile-landscape{
+      display: none !important;
+    }
+}
+  @media screen and (max-width: 479px) {
+    .hide-mobile{
+      display: none !important;
+    }
+}
+ 
+.margin-0 {
+  margin: 0rem !important;
+}
+  
+.padding-0 {
+  padding: 0rem !important;
+}
+
+.spacing-clean {
+padding: 0rem !important;
+margin: 0rem !important;
+}
+
+.margin-top {
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-top {
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+  
+.margin-right {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-right {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-bottom {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-bottom {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-left {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+  
+.padding-left {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+  
+.margin-horizontal {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.padding-horizontal {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+
+.margin-vertical {
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+  
+.padding-vertical {
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+/* Apply "..." at 100% width */
+.truncate-width { 
+		width: 100%; 
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+}
+/* Removes native scrollbar */
+.no-scrollbar {
+    -ms-overflow-style: none;
+    overflow: -moz-scrollbars-none; 
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+</style>
+</div>
+</div>
+<nav class="home-nav_component">
+<a aria-label="Askane, accueil" href="/" aria-current="page" class="home-nav_logo-link w-inline-block w--current">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f8420b836dfebfa92df_askane-logo.svg" loading="lazy" alt="askane." class="home-nav_logo"/>
+</a>
+<div class="home-nav_menu">
+<a href="/projets" class="home-nav_link">Projets</a>
+<a href="/offres" class="home-nav_link">Offres</a>
+<a href="/#methode" class="home-nav_link">Méthode</a>
+</div>
+<a href="/#contact" class="home-nav_button w-inline-block">
+<div class="home-button_text">Réserver un appel</div>
+<div class="home-button_line">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f8520b836dfebfa92f3_icon-arrow-white.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+<a role="button" aria-controls="nav-panel" aria-expanded="false" aria-label="Ouvrir le menu" href="#nav-panel" class="nav-burger">
+<span class="nav-burger_line">
+</span>
+<span class="nav-burger_line">
+</span>
+</a>
+<div id="nav-panel" class="nav-panel">
+<div class="nav-panel_inner">
+<div class="nav-panel_links">
+<a href="/projets" class="nav-panel_link">
+<span class="nav-panel_text">Projets</span>
+</a>
+<a href="/offres" class="nav-panel_link">
+<span class="nav-panel_text">Offres</span>
+</a>
+<a href="/#methode" class="nav-panel_link">
+<span class="nav-panel_text">Méthode</span>
+</a>
+<a href="/#contact" class="nav-panel_link">
+<span class="nav-panel_text">Contact</span>
+</a>
+</div>
+<div class="nav-panel_foot">
+<a href="/#contact" class="nav-panel_cta">Un projet en tête ? <span class="nav-panel_em">On en parle.</span>
+</a>
+<a href="/mentions-legales" class="nav-panel_legal">Mentions légales</a>
+</div>
+</div>
+</div>
+</nav>
+<main class="main-wrapper">
+<section id="hero" class="home-hero_component">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f847b5e385c47411010_home-hero-buste.avif" loading="lazy" sizes="(max-width: 3024px) 100vw, 3024px" srcset="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f847b5e385c47411010_home-hero-buste-p-500.avif 500w, https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f847b5e385c47411010_home-hero-buste-p-800.avif 800w, https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f847b5e385c47411010_home-hero-buste-p-1080.avif 1080w, https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f847b5e385c47411010_home-hero-buste-p-1600.avif 1600w, https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f847b5e385c47411010_home-hero-buste-p-2000.avif 2000w, https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f847b5e385c47411010_home-hero-buste-p-2600.avif 2600w, https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f847b5e385c47411010_home-hero-buste.avif 3024w" alt="Hero section representing a greek statue enhanced by AI." class="home-hero_render"/>
+<div class="home-hero_content">
+<div class="home-hero_head">
+<p class="home-hero_kicker">Studio de design augmenté</p>
+<h1 class="home-hero_title">Taillé par<br/>des humains.<span class="home-hero_title-em">Poli par l’IA.</span>
+</h1>
+</div>
+<p class="home-hero_text">Brand <!-- -->&amp;<!-- --> web, UX et motion design pour les startups B2B. La créativité reste humaine, et rien ne sort sans notre contrôle.</p>
+<div class="home-hero_buttons">
+<a href="#contact" class="home-button is-gradient w-inline-block">
+<div class="home-button_text">Réserver 15 minutes</div>
+<div class="home-button_line">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f8520b836dfebfa92f3_icon-arrow-white.svg" loading="lazy" alt="" class="home-button_icon"/>
+</a>
+<a href="#projets" class="home-button is-light w-inline-block">
+<div class="home-button_text">Voir les projets</div>
+<div class="home-button_line is-dark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f85602df3af968fc5bb_icon-arrow-dark.svg" loading="lazy" alt="" class="home-button_icon"/>
+</a>
+</div>
+</div>
+<a href="https://vimeo.com/1246439147?share=copy&amp;fl=sv&amp;fe=ci" target="_blank" class="home-hero_showreel w-inline-block">
+<div class="home-hero_showreel-text">Découvrir notre showreel</div>
+<div class="home-hero_play">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f857b5e385c47411045_icon-play.svg" loading="lazy" alt="" class="home-hero_play-icon"/>
+</div>
+</a>
+</section>
+<section class="home-logos_component">
+<div class="home-container">
+<div class="home-logos_header">
+<p class="home-logos_label">Ils nous font confiance</p>
+<p class="home-logos_caption">Joko, Sifflet, Gigi, et quelques autres.</p>
+</div>
+<div class="home-logos_list w-dyn-list">
+<div role="list" class="home-logos_grid w-dyn-items">
+<div role="listitem" class="home-logos_cell w-dyn-item">
+<div class="home-logos_mark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af60d915ff14eaf687b9b6b_6af60caf9666c2c5bdc2f335_cms-logotype.avif" loading="lazy" alt="Joko" class="home-logos_logo"/>
+</div>
+<div role="listitem" class="home-logos_cell w-dyn-item">
+<div class="home-logos_mark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af60d915ff14eaf687b9b6f_6af60caf8d47776f889fe709_cms-group-208.avif" loading="lazy" alt="Sifflet Data" class="home-logos_logo"/>
+</div>
+<div role="listitem" class="home-logos_cell w-dyn-item">
+<div class="home-logos_mark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af60d905ff14eaf687b9b57_6af60cb09666c2c5bdc2f367_cms-image-8.avif" loading="lazy" alt="Université de Lille" class="home-logos_logo"/>
+</div>
+<div role="listitem" class="home-logos_cell w-dyn-item">
+<div class="home-logos_mark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af60d915ff14eaf687b9b7e_6af60cae0558494a14cb5476_cms-supplyos_horizontal_blacklogo-classique.avif" loading="lazy" alt="Supply OS" class="home-logos_logo"/>
+</div>
+<div role="listitem" class="home-logos_cell w-dyn-item">
+<div class="home-logos_mark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af60d905ff14eaf687b9b65_6af60caf0c1b7dac08c7f020_cms-group-1000003046.avif" loading="lazy" alt="Gigi" class="home-logos_logo"/>
+</div>
+<div role="listitem" class="home-logos_cell w-dyn-item">
+<div class="home-logos_mark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af60d905ff14eaf687b9b5d_6af60cb09666c2c5bdc2f353_cms-image-7.avif" loading="lazy" alt="Kimple" class="home-logos_logo"/>
+</div>
+<div role="listitem" class="home-logos_cell w-dyn-item">
+<div class="home-logos_mark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af60d915ff14eaf687b9b73_6af60cae844597257dfd7a87_cms-logo-smart-couleur-1.avif" loading="lazy" alt="smart prospective" class="home-logos_logo"/>
+</div>
+<div role="listitem" class="home-logos_cell w-dyn-item">
+<div class="home-logos_mark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af60d905ff14eaf687b9b5a_6af60cb074894db4d28c437e_cms-frame-2147229698.avif" loading="lazy" alt="Tortilla" class="home-logos_logo"/>
+</div>
+<div role="listitem" class="home-logos_cell w-dyn-item">
+<div class="home-logos_mark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af60d915ff14eaf687b9b9e_6af60caf82fd90e26ac9582e_cms-mask-group-3.avif" loading="lazy" alt="ileo" class="home-logos_logo"/>
+</div>
+<div role="listitem" class="home-logos_cell w-dyn-item">
+<div class="home-logos_mark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af6540ae588bb6f471dd422_Logo%20HelloAssoB.png" loading="lazy" alt="HelloAsso" sizes="100vw" srcset="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af6540ae588bb6f471dd422_Logo%20HelloAssoB-p-500.png 500w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af6540ae588bb6f471dd422_Logo%20HelloAssoB-p-800.png 800w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af6540ae588bb6f471dd422_Logo%20HelloAssoB-p-1080.png 1080w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af6540ae588bb6f471dd422_Logo%20HelloAssoB.png 1262w" class="home-logos_logo"/>
+</div>
+<div role="listitem" class="home-logos_cell w-dyn-item">
+<div class="home-logos_mark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af60d905ff14eaf687b9b54_6af60cb0515969a1c8eee07c_cms-rectangle.avif" loading="lazy" alt="CMA Grand EST" class="home-logos_logo"/>
+</div>
+<div role="listitem" class="home-logos_cell w-dyn-item">
+<div class="home-logos_mark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af60d915ff14eaf687b9b7a_6af60cae82fd90e26ac957d9_cms-mask-group-1.avif" loading="lazy" alt="poke me" class="home-logos_logo"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="manifeste" class="home-manifesto_component">
+<div class="home-manifesto_sticky">
+<div class="home-container">
+<p class="home-manifesto_text">Nous ne nous contentons pas de créer, nous donnons vie à vos <span class="home-manifesto_em">idées.</span> Un seul studio pour votre marque, votre site, votre produit et vos vidéos.</p>
+</div>
+</div>
+</section>
+<section id="projets" class="home-projects_component">
+<div class="home-container">
+<div class="home-projects_header">
+<h2 class="home-projects_title">Nos projets<span class="home-projects_title-em">récents.</span>
+</h2>
+<div class="home-projects_aside">
+<div class="home-projects_eye">
+<div class="home-projects_iris">
+<div class="home-projects_pupil">
+</div>
+<div class="home-projects_glint">
+</div>
+</div>
+</div>
+<p class="home-projects_lead">Une sélection. Survolez une ligne : la lentille montre le projet, en couleur.</p>
+</div>
+</div>
+<div class="w-dyn-list">
+<div role="list" class="home-projects_list w-dyn-items">
+<div role="listitem" class="w-dyn-item">
+<a data-slug="joko" href="#" class="home-projects_row w-inline-block">
+<div class="home-projects_num">
+</div>
+<h3 class="home-projects_name">Joko</h3>
+<p class="home-projects_desc">Refonte intégrale et déploiement d’un écosystème web hybride pour JOKO.</p>
+<p class="home-projects_tags">UX UI Design · Webflow</p>
+<p class="home-projects_year">2025</p>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af48ae2f78105971e4a03e7_icon-arrow-white-20.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-projects_arrow"/>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652efe740039368542b5f_Vignette%20%C2%B7%20Joko.png" loading="lazy" alt="Joko" sizes="100vw" srcset="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652efe740039368542b5f_Vignette%20%C2%B7%20Joko-p-500.png 500w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652efe740039368542b5f_Vignette%20%C2%B7%20Joko-p-800.png 800w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652efe740039368542b5f_Vignette%20%C2%B7%20Joko-p-1080.png 1080w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652efe740039368542b5f_Vignette%20%C2%B7%20Joko.png 1500w" class="home-projects_img"/>
+</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a data-slug="tomorro" href="#" class="home-projects_row w-inline-block">
+<div class="home-projects_num">
+</div>
+<h3 class="home-projects_name">Tomorro</h3>
+<p class="home-projects_desc">Créer une vidéo en motion design reprenant 3 fonctionnalités primordiales de l&#x27;outil TOMORRO</p>
+<p class="home-projects_tags">UX UI Design · Motion design</p>
+<p class="home-projects_year">2026</p>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af48ae2f78105971e4a03e7_icon-arrow-white-20.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-projects_arrow"/>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652a3c880c46a21dec6f9_Vignette%20%C2%B7%20Tomorro.png" loading="lazy" alt="Tomorro" sizes="100vw" srcset="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652a3c880c46a21dec6f9_Vignette%20%C2%B7%20Tomorro-p-500.png 500w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652a3c880c46a21dec6f9_Vignette%20%C2%B7%20Tomorro-p-800.png 800w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652a3c880c46a21dec6f9_Vignette%20%C2%B7%20Tomorro-p-1080.png 1080w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652a3c880c46a21dec6f9_Vignette%20%C2%B7%20Tomorro-p-1600.png 1600w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652a3c880c46a21dec6f9_Vignette%20%C2%B7%20Tomorro.png 2000w" class="home-projects_img"/>
+</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a data-slug="sifflet-data" href="#" class="home-projects_row w-inline-block">
+<div class="home-projects_num">
+</div>
+<h3 class="home-projects_name">Sifflet Data</h3>
+<p class="home-projects_desc">Refonte et accompagnement sur l’ensemble des supports de communication de Sifflet Data.</p>
+<p class="home-projects_tags">UX UI Design · Branding · Motion design</p>
+<p class="home-projects_year">2025</p>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af48ae2f78105971e4a03e7_icon-arrow-white-20.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-projects_arrow"/>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af65302a3755de6bf874d24_Vignette%20%C2%B7%20Sifflet%20Data.png" loading="lazy" alt="Sifflet Data" sizes="100vw" srcset="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af65302a3755de6bf874d24_Vignette%20%C2%B7%20Sifflet%20Data-p-500.png 500w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af65302a3755de6bf874d24_Vignette%20%C2%B7%20Sifflet%20Data-p-800.png 800w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af65302a3755de6bf874d24_Vignette%20%C2%B7%20Sifflet%20Data-p-1080.png 1080w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af65302a3755de6bf874d24_Vignette%20%C2%B7%20Sifflet%20Data.png 1500w" class="home-projects_img"/>
+</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a data-slug="gigi" href="#" class="home-projects_row w-inline-block">
+<div class="home-projects_num">
+</div>
+<h3 class="home-projects_name">Gigi</h3>
+<p class="home-projects_desc">Propulser l&#x27;outil Gigi au sommet de la désirabilité.</p>
+<p class="home-projects_tags">Motion design · UX UI</p>
+<p class="home-projects_year">2025</p>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af48ae2f78105971e4a03e7_icon-arrow-white-20.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-projects_arrow"/>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652df6471d30e22388d2b_Vignette%20%C2%B7%20Gigi.png" loading="lazy" alt="Gigi" sizes="100vw" srcset="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652df6471d30e22388d2b_Vignette%20%C2%B7%20Gigi-p-500.png 500w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652df6471d30e22388d2b_Vignette%20%C2%B7%20Gigi-p-800.png 800w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652df6471d30e22388d2b_Vignette%20%C2%B7%20Gigi-p-1080.png 1080w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652df6471d30e22388d2b_Vignette%20%C2%B7%20Gigi.png 1500w" class="home-projects_img"/>
+</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a data-slug="cyruss" href="#" class="home-projects_row w-inline-block">
+<div class="home-projects_num">
+</div>
+<h3 class="home-projects_name">Cyruss</h3>
+<p class="home-projects_desc">Transformer le parcours locatif, souvent perçu comme un parcours du combattant, en une expérience fluide, sécurisée et intelligente</p>
+<p class="home-projects_tags">UX UI Design · Branding</p>
+<p class="home-projects_year">2025</p>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af48ae2f78105971e4a03e7_icon-arrow-white-20.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-projects_arrow"/>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652d0f160151baa3d5fc9_Vignette%20%C2%B7%20Cyruss.png" loading="lazy" alt="Cyruss" sizes="100vw" srcset="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652d0f160151baa3d5fc9_Vignette%20%C2%B7%20Cyruss-p-500.png 500w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652d0f160151baa3d5fc9_Vignette%20%C2%B7%20Cyruss-p-800.png 800w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652d0f160151baa3d5fc9_Vignette%20%C2%B7%20Cyruss-p-1080.png 1080w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af652d0f160151baa3d5fc9_Vignette%20%C2%B7%20Cyruss.png 1500w" class="home-projects_img"/>
+</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a data-slug="supply" href="#" class="home-projects_row w-inline-block">
+<div class="home-projects_num">
+</div>
+<h3 class="home-projects_name">SupplyOS</h3>
+<p class="home-projects_desc">Créer un cockpit unifié pour le commerce de demain.</p>
+<p class="home-projects_tags">UX UI Design · Webflow</p>
+<p class="home-projects_year">2023 - 2026</p>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af48ae2f78105971e4a03e7_icon-arrow-white-20.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-projects_arrow"/>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af65320a3755de6bf87503b_Vignette%20%C2%B7%20SupplyOS.png" loading="lazy" alt="SupplyOS" sizes="100vw" srcset="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af65320a3755de6bf87503b_Vignette%20%C2%B7%20SupplyOS-p-500.png 500w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af65320a3755de6bf87503b_Vignette%20%C2%B7%20SupplyOS-p-800.png 800w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af65320a3755de6bf87503b_Vignette%20%C2%B7%20SupplyOS-p-1080.png 1080w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af65320a3755de6bf87503b_Vignette%20%C2%B7%20SupplyOS.png 1500w" class="home-projects_img"/>
+</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a data-slug="ileo" href="#" class="home-projects_row w-inline-block">
+<div class="home-projects_num">
+</div>
+<h3 class="home-projects_name">iLeo</h3>
+<p class="home-projects_desc">Redéfinir les standards du SIRH par le design et l&#x27;innovation web.</p>
+<p class="home-projects_tags">Website</p>
+<p class="home-projects_year">2024</p>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af48ae2f78105971e4a03e7_icon-arrow-white-20.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-projects_arrow"/>
+<img src="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af6531145c25a72767d8971_Vignette%20%C2%B7%20iLeo.png" loading="lazy" alt="iLeo" sizes="100vw" srcset="https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af6531145c25a72767d8971_Vignette%20%C2%B7%20iLeo-p-500.png 500w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af6531145c25a72767d8971_Vignette%20%C2%B7%20iLeo-p-800.png 800w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af6531145c25a72767d8971_Vignette%20%C2%B7%20iLeo-p-1080.png 1080w, https://cdn.prod.website-files.com/680a1211866ef36b67ff1198/6af6531145c25a72767d8971_Vignette%20%C2%B7%20iLeo.png 1500w" class="home-projects_img"/>
+</a>
+</div>
+</div>
+</div>
+<div class="home-projects_footer">
+<p class="home-projects_more">Le reste du portfolio vous attend sur la page Projets.</p>
+<a href="/projets" class="home-button is-light w-inline-block">
+<div class="home-button_text">Voir tous les projets</div>
+<div class="home-button_line is-dark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f85602df3af968fc5bb_icon-arrow-dark.svg" loading="lazy" alt="Flèche noire pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+</div>
+</div>
+<div class="home-projects_lens">
+<div class="home-projects_lens-img">
+</div>
+<div class="home-projects_lens-shade">
+</div>
+</div>
+</section>
+<section id="offres" class="home-offers_component">
+<div class="home-container-1">
+<div class="home-offers_header">
+<h2 class="home-offers_title">Choisissez vos services.<span class="home-offers_title-em">
+<strong class="bold-text">Composez votre brief.</strong>
+</span>
+</h2>
+<p class="home-offers_lead">Chaque service a un prix de départ, un délai et un périmètre clairs. Ajoutez-en un ou plusieurs à votre brief, on en parle en 15 minutes.</p>
+</div>
+</div>
+<div class="home-offers_scroll">
+<div class="home-offers_pin">
+<div class="home-offers_track">
+<article data-offer="landing" class="home-offers_plate">
+<div class="home-offers_plate-inner">
+<div class="home-offers_info">
+<div class="home-offers_num">01</div>
+<div class="home-offers_group">Lancer</div>
+<h3 class="home-offers_name">Landing page</h3>
+<p class="home-offers_desc">Une page qui convertit : structure, wording, design, intégration Webflow et mise en ligne.</p>
+<div class="home-offers_price">
+<div class="home-offers_from">à partir de</div>
+<div class="home-offers_amount">1 900 €</div>
+<div class="home-offers_terms">HT   ·   2 jours</div>
+</div>
+<div class="home-offers_actions">
+<a href="/offres#services" class="home-offers_button is-ghost w-inline-block">
+<div class="home-button_text">+ Ajouter au brief</div>
+<div class="home-button_line">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f8520b836dfebfa92f3_icon-arrow-white.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+<a href="/offres#services" class="home-offers_button is-light w-inline-block">
+<div class="home-button_text">Découvrir</div>
+<div class="home-button_line is-dark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f85602df3af968fc5bb_icon-arrow-dark.svg" loading="lazy" alt="Flèche noire pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+</div>
+</div>
+<div class="home-offers_bench">
+<div class="home-offers_spot">
+</div>
+<div class="home-offers_dots">
+</div>
+<div class="home-offers_visual">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4a0e173dfbc04e8d0e2da_home-offre-landing.svg" loading="lazy" alt="Illustration Landing page" class="home-offers_visual-img"/>
+</div>
+</div>
+</div>
+</article>
+<article data-offer="launch" class="home-offers_plate">
+<div class="home-offers_plate-inner">
+<div class="home-offers_info">
+<div class="home-offers_num">02</div>
+<div class="home-offers_group">Lancer</div>
+<h3 class="home-offers_name">Motion design</h3>
+<div class="home-offers_sub">Launch product</div>
+<p class="home-offers_desc">La vidéo motion design qui explique votre produit en 30 secondes. Script, animation, son, déclinée en 16:9, 1:1 et 9:16.</p>
+<div class="home-offers_price">
+<div class="home-offers_from">à partir de</div>
+<div class="home-offers_amount">3 200 €</div>
+<div class="home-offers_terms">HT   ·   6 jours</div>
+</div>
+<div class="home-offers_actions">
+<a href="/offres#services" class="home-offers_button is-ghost w-inline-block">
+<div class="home-button_text">+ Ajouter au brief</div>
+<div class="home-button_line">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f8520b836dfebfa92f3_icon-arrow-white.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+<a href="/offres#services" class="home-offers_button is-light w-inline-block">
+<div class="home-button_text">Découvrir</div>
+<div class="home-button_line is-dark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f85602df3af968fc5bb_icon-arrow-dark.svg" loading="lazy" alt="Flèche noire pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+</div>
+</div>
+<div class="home-offers_bench">
+<div class="home-offers_spot">
+</div>
+<div class="home-offers_dots">
+</div>
+<div class="home-offers_visual is-wide">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4a0e138853ff0a13b8190_home-offre-launch.svg" loading="lazy" alt="Illustration Motion design" class="home-offers_visual-img"/>
+</div>
+</div>
+</div>
+</article>
+<article data-offer="branding" class="home-offers_plate">
+<div class="home-offers_plate-inner">
+<div class="home-offers_info">
+<div class="home-offers_num">03</div>
+<div class="home-offers_group is-build">Construire</div>
+<h3 class="home-offers_name">Branding</h3>
+<p class="home-offers_desc">Identité, logo, couleurs, typographies et charte. La base de tout le reste.</p>
+<div class="home-offers_price">
+<div class="home-offers_from">à partir de</div>
+<div class="home-offers_amount">2 200 €</div>
+<div class="home-offers_terms">HT   ·   4 à 6 semaines</div>
+</div>
+<div class="home-offers_actions">
+<a href="/offres#services" class="home-offers_button is-ghost w-inline-block">
+<div class="home-button_text">+ Ajouter au brief</div>
+<div class="home-button_line">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f8520b836dfebfa92f3_icon-arrow-white.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+<a href="/offres#services" class="home-offers_button is-light w-inline-block">
+<div class="home-button_text">Découvrir</div>
+<div class="home-button_line is-dark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f85602df3af968fc5bb_icon-arrow-dark.svg" loading="lazy" alt="Flèche noire pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+</div>
+</div>
+<div class="home-offers_bench">
+<div class="home-offers_spot">
+</div>
+<div class="home-offers_dots">
+</div>
+<div class="home-offers_visual">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4a0e233cd47a3f4d18b9b_home-offre-branding.svg" loading="lazy" alt="Illustration Branding" class="home-offers_visual-img"/>
+</div>
+</div>
+</div>
+</article>
+<article data-offer="website" class="home-offers_plate">
+<div class="home-offers_plate-inner">
+<div class="home-offers_info">
+<div class="home-offers_num">04</div>
+<div class="home-offers_group is-build">Construire</div>
+<h3 class="home-offers_name">Website</h3>
+<p class="home-offers_desc">Site vitrine sur mesure sous Webflow : accueil et 4 pages, SEO, et vous restez autonome.</p>
+<div class="home-offers_price">
+<div class="home-offers_from">à partir de</div>
+<div class="home-offers_amount">3 800 €</div>
+<div class="home-offers_terms">HT   ·   4 à 6 semaines</div>
+</div>
+<div class="home-offers_actions">
+<a href="/offres#services" class="home-offers_button is-ghost w-inline-block">
+<div class="home-button_text">+ Ajouter au brief</div>
+<div class="home-button_line">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f8520b836dfebfa92f3_icon-arrow-white.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+<a href="/offres#services" class="home-offers_button is-light w-inline-block">
+<div class="home-button_text">Découvrir</div>
+<div class="home-button_line is-dark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f85602df3af968fc5bb_icon-arrow-dark.svg" loading="lazy" alt="Flèche noire pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+</div>
+</div>
+<div class="home-offers_bench">
+<div class="home-offers_spot">
+</div>
+<div class="home-offers_dots">
+</div>
+<div class="home-offers_visual">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4a0e2d9de25d88cdcab3e_home-offre-website.svg" loading="lazy" alt="Illustration Website" class="home-offers_visual-img"/>
+</div>
+</div>
+</div>
+</article>
+<article data-offer="ux" class="home-offers_plate">
+<div class="home-offers_plate-inner">
+<div class="home-offers_info">
+<div class="home-offers_num">05</div>
+<div class="home-offers_group is-build">Construire</div>
+<h3 class="home-offers_name">UX Product</h3>
+<p class="home-offers_desc">Parcours, dashboards et design system : des interfaces SaaS que vos utilisateurs comprennent du premier coup.</p>
+<div class="home-offers_price">
+<div class="home-offers_from">à partir de</div>
+<div class="home-offers_amount">6 300 €</div>
+<div class="home-offers_terms">HT   ·   3 à 8 semaines</div>
+</div>
+<div class="home-offers_actions">
+<a href="/offres#services" class="home-offers_button is-ghost w-inline-block">
+<div class="home-button_text">+ Ajouter au brief</div>
+<div class="home-button_line">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f8520b836dfebfa92f3_icon-arrow-white.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+<a href="/offres#services" class="home-offers_button is-light w-inline-block">
+<div class="home-button_text">Découvrir</div>
+<div class="home-button_line is-dark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f85602df3af968fc5bb_icon-arrow-dark.svg" loading="lazy" alt="Flèche noire pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+</div>
+</div>
+<div class="home-offers_bench">
+<div class="home-offers_spot">
+</div>
+<div class="home-offers_dots">
+</div>
+<div class="home-offers_visual">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4a0e20c363bcac08550df_home-offre-ux.svg" loading="lazy" alt="Illustration UX Product" class="home-offers_visual-img"/>
+</div>
+</div>
+</div>
+</article>
+<article data-offer="studio" class="home-offers_plate">
+<div class="home-offers_plate-inner">
+<div class="home-offers_info">
+<div class="home-offers_num">06</div>
+<div class="home-offers_group is-run">Produire en continu</div>
+<h3 class="home-offers_name">Studio design</h3>
+<p class="home-offers_desc">Social media et contenus : posts, carrousels, motion et newsletters, produits chaque mois à vos couleurs.</p>
+<div class="home-offers_price">
+<div class="home-offers_from">à partir de</div>
+<div class="home-offers_amount">1 900 €</div>
+<div class="home-offers_terms">HT / mois   ·   25 h par mois</div>
+</div>
+<div class="home-offers_actions">
+<a href="/offres#services" class="home-offers_button is-ghost w-inline-block">
+<div class="home-button_text">+ Ajouter au brief</div>
+<div class="home-button_line">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f8520b836dfebfa92f3_icon-arrow-white.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+<a href="/offres#services" class="home-offers_button is-light w-inline-block">
+<div class="home-button_text">Découvrir</div>
+<div class="home-button_line is-dark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f85602df3af968fc5bb_icon-arrow-dark.svg" loading="lazy" alt="Flèche noire pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+</div>
+</div>
+<div class="home-offers_bench">
+<div class="home-offers_spot">
+</div>
+<div class="home-offers_dots">
+</div>
+<div class="home-offers_visual is-wide">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4a0e3918892839772e87c_home-offre-studio.svg" loading="lazy" alt="Illustration Studio design" class="home-offers_visual-img"/>
+</div>
+</div>
+</div>
+</article>
+<article data-offer="oneday" class="home-offers_plate">
+<div class="home-offers_plate-inner">
+<div class="home-offers_info">
+<div class="home-offers_num">07</div>
+<div class="home-offers_group is-run">Produire en continu</div>
+<h3 class="home-offers_name">1-day</h3>
+<p class="home-offers_desc">Une journée entière de l’équipe Askane sur vos priorités du moment. Vous réservez vos jours, on s’adapte.</p>
+<div class="home-offers_price">
+<div class="home-offers_from">à partir de</div>
+<div class="home-offers_amount">690 €</div>
+<div class="home-offers_terms">HT / jour   ·   3 jours min. par mois</div>
+</div>
+<div class="home-offers_actions">
+<a href="/offres#services" class="home-offers_button is-ghost w-inline-block">
+<div class="home-button_text">+ Ajouter au brief</div>
+<div class="home-button_line">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f8520b836dfebfa92f3_icon-arrow-white.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+<a href="/offres#services" class="home-offers_button is-light w-inline-block">
+<div class="home-button_text">Découvrir</div>
+<div class="home-button_line is-dark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f85602df3af968fc5bb_icon-arrow-dark.svg" loading="lazy" alt="Flèche noire pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+</div>
+</div>
+<div class="home-offers_bench">
+<div class="home-offers_spot">
+</div>
+<div class="home-offers_dots">
+</div>
+<div class="home-offers_visual">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4a0e32974dd2aec76c3a9_home-offre-oneday.svg" loading="lazy" alt="Illustration 1-day" class="home-offers_visual-img"/>
+</div>
+</div>
+</div>
+</article>
+</div>
+<div class="home-offers_steps">
+<a href="#offres" class="home-offers_step w-inline-block">
+<div class="home-offers_step-bar">
+<div class="home-offers_step-fill">
+</div>
+</div>
+<div class="home-offers_step-text">Landing page</div>
+</a>
+<a href="#offres" class="home-offers_step w-inline-block">
+<div class="home-offers_step-bar">
+<div class="home-offers_step-fill">
+</div>
+</div>
+<div class="home-offers_step-text">Motion design</div>
+</a>
+<a href="#offres" class="home-offers_step w-inline-block">
+<div class="home-offers_step-bar">
+<div class="home-offers_step-fill">
+</div>
+</div>
+<div class="home-offers_step-text">Branding</div>
+</a>
+<a href="#offres" class="home-offers_step w-inline-block">
+<div class="home-offers_step-bar">
+<div class="home-offers_step-fill">
+</div>
+</div>
+<div class="home-offers_step-text">Website</div>
+</a>
+<a href="#offres" class="home-offers_step w-inline-block">
+<div class="home-offers_step-bar">
+<div class="home-offers_step-fill">
+</div>
+</div>
+<div class="home-offers_step-text">UX Product</div>
+</a>
+<a href="#offres" class="home-offers_step w-inline-block">
+<div class="home-offers_step-bar">
+<div class="home-offers_step-fill">
+</div>
+</div>
+<div class="home-offers_step-text">Studio design</div>
+</a>
+<a href="#offres" class="home-offers_step w-inline-block">
+<div class="home-offers_step-bar">
+<div class="home-offers_step-fill">
+</div>
+</div>
+<div class="home-offers_step-text">1-day</div>
+</a>
+</div>
+</div>
+</div>
+<div class="home-brief_wrap">
+<div data-home-brief="" aria-hidden="true" class="offres-mk_brief">
+<div class="offres-mk_brief-left">
+<div class="offres-mk_brief-title">Mon brief</div>
+<div data-brief-chips="" class="offres-mk_chips">
+<div data-brief-empty="" class="offres-mk_brief-empty">Ajoutez un ou plusieurs services</div>
+</div>
+</div>
+<div class="offres-mk_brief-right">
+<div class="offres-mk_total">
+<div class="offres-mk_total-label">Estimation de départ</div>
+<div data-brief-total="" class="offres-mk_total-value">0<!-- --> <!-- -->€ HT</div>
+</div>
+<a href="#contact" class="offres-mk_brief-cta w-inline-block">
+<div>En parler en 15 minutes</div>
+<div class="offres-mk_sep is-brief">
+</div>
+<div class="offres-mk_icon is-brief">
+</div>
+</a>
+</div>
+</div>
+</div>
+</section>
+<section id="methode" class="home-method_component">
+<div class="home-container">
+<div class="home-method_layout">
+<div class="home-method_head">
+<h2 class="home-method_title">Une <span class="home-method_title-em">méthodo</span>
+<span class="home-method_title-line">aux p’tits soins<!-- --> <!-- -->!</span>
+</h2>
+<p class="home-method_lead">Trois temps, un seul interlocuteur, et vous voyez l’avancement à chaque étape.</p>
+</div>
+<div class="home-method_steps">
+<article data-step="ecoute" class="home-method_card">
+<div class="home-method_card-inner">
+<div class="home-method_content">
+<div class="home-method_num">01</div>
+<h3 class="home-method_name">D’abord on vous écoute.</h3>
+<p class="home-method_desc">Partagez vos envies, vos idées et laissez-nous construire votre vitrine sur mesure.</p>
+</div>
+<div class="home-method_visual">
+<div class="home-method_dots">
+</div>
+<div class="home-method_art">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c199ddc9f9e5977b786a_methode-ecoute.svg" loading="lazy" alt="Appel découverte et brief" class="home-method_art-img"/>
+</div>
+</div>
+</div>
+</article>
+<article data-step="creation" class="home-method_card">
+<div class="home-method_card-inner">
+<div class="home-method_content">
+<div class="home-method_num">02</div>
+<h3 class="home-method_name">Puis nous créons.</h3>
+<p class="home-method_desc">Nous concevons votre projet from scratch. Chaque détail compte. Patientez encore un peu…</p>
+</div>
+<div class="home-method_visual">
+<div class="home-method_dots">
+</div>
+<div class="home-method_art">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c1999d5806136fb7d311_methode-creation.svg" loading="lazy" alt="Maquette en cours et déclinaisons" class="home-method_art-img"/>
+</div>
+</div>
+</div>
+</article>
+<article data-step="profit" class="home-method_card">
+<div class="home-method_card-inner">
+<div class="home-method_content">
+<div class="home-method_num">03</div>
+<h3 class="home-method_name">Enfin, vous profitez.</h3>
+<p class="home-method_desc">Votre projet est terminé. Branding, webdesign, landing page… Vous n’avez plus qu’à l’exploiter.</p>
+</div>
+<div class="home-method_visual">
+<div class="home-method_dots">
+</div>
+<div class="home-method_art">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c199e7f8ec9052d6ba78_methode-profit.svg" loading="lazy" alt="Site en ligne et visiteurs" class="home-method_art-img"/>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+<div class="home-method_guarantees">
+<article class="home-method_card is-wide">
+<div class="home-method_card-inner is-wide">
+<h3 class="home-method_g-title">SEO technique et responsive</h3>
+<p class="home-method_g-text">Mesuré sur Lighthouse, livré avec.</p>
+<div class="home-method_rings">
+<div class="home-method_ring">
+<div class="home-method_ring-gauge">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c199e7f8ec9052d6ba99_methode-anneau.svg" loading="lazy" alt="Diagramme circulaire avec quatre segments numérotés de 1 à 4 en surbrillance, encadrés par une légende indiquant la méthode en anneau, composée de quatre étapes montrées autour du cercle." class="home-method_ring-track"/>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c19addc9f9e5977b78dc_methode-score-98.svg" loading="lazy" alt="Cercle partiellement tracé avec un dégradé de couleur allant de l&#x27;orange au rose." class="home-method_ring-score"/>
+<div class="home-method_ring-value">98</div>
+</div>
+<div class="home-method_ring-label">Performances</div>
+</div>
+<div class="home-method_ring">
+<div class="home-method_ring-gauge">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c199e7f8ec9052d6ba99_methode-anneau.svg" loading="lazy" alt="Diagramme circulaire avec quatre segments numérotés de 1 à 4 en surbrillance, encadrés par une légende indiquant la méthode en anneau, composée de quatre étapes montrées autour du cercle." class="home-method_ring-track"/>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c19addc9f9e5977b78f0_methode-score-95.svg" loading="lazy" alt="Cercle incomplet dégradé du orange au rose, formant un anneau ouvert." class="home-method_ring-score"/>
+<div class="home-method_ring-value">95</div>
+</div>
+<div class="home-method_ring-label">Bonnes pratiques</div>
+</div>
+<div class="home-method_ring">
+<div class="home-method_ring-gauge">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c199e7f8ec9052d6ba99_methode-anneau.svg" loading="lazy" alt="Diagramme circulaire avec quatre segments numérotés de 1 à 4 en surbrillance, encadrés par une légende indiquant la méthode en anneau, composée de quatre étapes montrées autour du cercle." class="home-method_ring-track"/>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c19af39255c311068222_methode-score-100.svg" loading="lazy" alt="Cercle complet dégradé du orange au rose." class="home-method_ring-score"/>
+<div class="home-method_ring-value">100</div>
+</div>
+<div class="home-method_ring-label">SEO</div>
+</div>
+<div class="home-method_ring">
+<div class="home-method_ring-gauge">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c199e7f8ec9052d6ba99_methode-anneau.svg" loading="lazy" alt="Diagramme circulaire avec quatre segments numérotés de 1 à 4 en surbrillance, encadrés par une légende indiquant la méthode en anneau, composée de quatre étapes montrées autour du cercle." class="home-method_ring-track"/>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c19af9b0004b27674982_methode-score-97.svg" loading="lazy" alt="Cercle incomplet avec un dégradé de couleur allant de l&#x27;orange au rose sur un fond blanc." class="home-method_ring-score"/>
+<div class="home-method_ring-value">97</div>
+</div>
+<div class="home-method_ring-label">Accessibilité</div>
+</div>
+</div>
+</div>
+</article>
+<article class="home-method_card is-small">
+<div class="home-method_card-inner is-small">
+<h3 class="home-method_g-title">Retours illimités</h3>
+<p class="home-method_g-text">Jusqu’à pleine satisfaction. Sans coûts supplémentaires ou cachés.</p>
+</div>
+</article>
+<article class="home-method_card is-small">
+<div class="home-method_card-inner is-small">
+<div class="home-method_big">100<!-- --> <!-- -->%</div>
+<p class="home-method_g-text is-tight">de clients satisfaits.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section id="equipe" class="home-team_component">
+<div class="home-team_word">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c8c307100e95649d5659_equipe-en-equipe.svg" loading="lazy" alt="En équipe" class="home-team_word-img"/>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c8c307100e95649d5659_equipe-en-equipe.svg" loading="lazy" alt="Texte en italique noir disant « En équipe » sur fond clair." class="home-team_word-hi"/>
+</div>
+<div class="home-team_photo">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c8c307100e95649d566d_equipe-william-hugo.avif" loading="lazy" sizes="(max-width: 791px) 100vw, 791px" srcset="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c8c307100e95649d566d_equipe-william-hugo-p-500.avif 500w, https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c8c307100e95649d566d_equipe-william-hugo.avif 791w" alt="William et Hugo, l’équipe Askane" class="home-team_photo-img"/>
+</div>
+<div class="home-team_member is-william">
+<h3 class="home-team_name">William</h3>
+<p class="home-team_role">Designer <!-- -->&amp;<!-- --> <span class="home-team_role-em">expert Webflow</span>
+</p>
+<p class="home-team_text">Votre site atteindra de nouveaux sommets grâce à un site Webflow performant et méticuleusement préparé.</p>
+</div>
+<div class="home-team_member is-hugo">
+<h3 class="home-team_name">Hugo</h3>
+<p class="home-team_role is-hugo">Fondateur <!-- -->&amp;<!-- --> <span class="home-team_role-em">directeur de création</span>
+</p>
+<p class="home-team_text is-hugo">Pour le design et les maquettes, c’est à lui que vous aurez affaire<!-- --> <!-- -->!</p>
+</div>
+</section>
+<section id="temoignages" class="home-reviews_component">
+<div class="home-container">
+<h2 class="home-reviews_title">Nos clients vous le diront <span class="home-reviews_title-em">mieux que nous<!-- --> <!-- -->!</span>
+</h2>
+<div class="home-reviews_grid">
+<article class="home-reviews_card is-wide">
+<div class="home-reviews_visual">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c8c33f34dee0a8f5efba_temoignage-sifflet.avif" loading="lazy" sizes="(max-width: 1200px) 100vw, 1200px" srcset="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c8c33f34dee0a8f5efba_temoignage-sifflet-p-500.avif 500w, https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c8c33f34dee0a8f5efba_temoignage-sifflet-p-800.avif 800w, https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c8c33f34dee0a8f5efba_temoignage-sifflet-p-1080.avif 1080w, https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c8c33f34dee0a8f5efba_temoignage-sifflet.avif 1200w" alt="Interface utilisateur de Sentinel montrant une détection d&#x27;anomalie dans les commandes quotidiennes avec des alertes pour changement de distribution, métriques, fraîcheur des données, changement de schéma, et une surveillance automatique des valeurs nulles et dérives de corrélation dans une table de données." class="home-reviews_visual-img"/>
+<div class="home-reviews_fade">
+</div>
+</div>
+<div class="home-reviews_card-inner is-wide">
+<p class="home-reviews_quote is-wide">«<!-- --> <!-- -->Je ne peux que recommander Askane si vous cherchez un partenaire de confiance.<!-- --> <!-- -->»</p>
+<div class="home-reviews_who">
+<div class="home-reviews_name">Lindsay King</div>
+<div class="home-reviews_role">Head of Integrated Marketing <!-- -->&amp;<!-- --> Brand Strategy, Sifflet Data</div>
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c8c4778020294b0fd3ec_temoignage-logo-sifflet.avif" loading="lazy" alt="Sifflet Data" class="home-reviews_logo"/>
+</div>
+</article>
+<article class="home-reviews_card">
+<div class="home-reviews_card-inner">
+<p class="home-reviews_quote">«<!-- --> <!-- -->I really appreciated their reactivity, their creativity, and the human side throughout the work process.<!-- --> <!-- -->»</p>
+<div class="home-reviews_who">
+<div class="home-reviews_name">Benoît Duhamel</div>
+<div class="home-reviews_role">CEO <!-- -->&amp;<!-- --> Founder, S</div>
+</div>
+</div>
+</article>
+<article class="home-reviews_card">
+<div class="home-reviews_card-inner">
+<p class="home-reviews_quote">«<!-- --> <!-- -->The website looks absolutely fire, and I’d work with you again with my eyes closed.<!-- --> <!-- -->»</p>
+<div class="home-reviews_who">
+<div class="home-reviews_name">Isabelle Lejeune</div>
+<div class="home-reviews_role">CMO, Joko</div>
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4c8c4caf991bd0b1d6699_temoignage-logo-joko.avif" loading="lazy" alt="Joko" class="home-reviews_logo"/>
+</div>
+</article>
+<article class="home-reviews_card is-wide">
+<div class="home-reviews_visual">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af65b1e85943eaa9628aa2a_4%20%C2%B7%202_1.avif" loading="lazy" sizes="(max-width: 3200px) 100vw, 3200px" srcset="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af65b1e85943eaa9628aa2a_4%20%C2%B7%202_1-p-500.png 500w, https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af65b1e85943eaa9628aa2a_4%20%C2%B7%202_1-p-800.png 800w, https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af65b1e85943eaa9628aa2a_4%20%C2%B7%202_1.avif 3200w" alt="Capture d&#x27;écran d&#x27;une interface web Smart Property affichant une galerie média avec onglets de filtres par tags comme images, vidéos, marketing et communication. La zone centrale montre des vignettes de médias avec options comme éditer, dupliquer, désactiver, télécharger. À droite, un panneau de résumé et de contrôle permet de configurer les jours et heures, la température, la date de début et fin, et la météo, avec des curseurs et cases à cocher en français." class="home-reviews_visual-img"/>
+<div class="home-reviews_fade">
+</div>
+</div>
+<div class="home-reviews_card-inner is-wide">
+<p class="home-reviews_quote is-wide">La meilleure des agences ! De la bonne humeur au produit fini et ce depuis 5 ans.</p>
+<div class="home-reviews_who">
+<div class="home-reviews_name">Oussama Abbou</div>
+<div class="home-reviews_role">CEO &amp; Founder, SmartProspective</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section id="contact" class="home-contact_component">
+<div class="home-contact_head">
+<h2 class="home-contact_title">
+<span class="home-contact_title-line">Parlons</span>
+<span class="home-contact_title-line is-two">de votre <span class="home-contact_title-em">projet</span>
+</span>
+</h2>
+<p class="home-contact_text">Réservez 15 minutes ou écrivez-nous<!-- --> <!-- -->: réponse sous 24<!-- --> <!-- -->h ouvrées.</p>
+</div>
+<div class="home-contact_offers">
+<div class="home-contact_track">
+<div data-offer="landing" class="home-contact_tile">
+<div class="home-contact_tile-inner">
+<div class="home-contact_cat">Lancer</div>
+<div class="home-contact_tile-name">Landing page</div>
+<div class="home-contact_from">à partir de</div>
+<div class="home-contact_price">1<!-- --> <!-- -->900<!-- --> <!-- -->€</div>
+<div class="home-contact_meta">HT · 2 jours</div>
+<div aria-label="Ajouter Landing page au brief" class="home-contact_add">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4e888e95c96cee8cdb034_home-icon-plus.svg" loading="lazy" alt="Signe plus blanc épais centré sur un fond gris foncé." class="home-contact_add-icon"/>
+</div>
+</div>
+</div>
+<div data-offer="launch" class="home-contact_tile">
+<div class="home-contact_tile-inner">
+<div class="home-contact_cat">Lancer</div>
+<div class="home-contact_tile-name">Motion design</div>
+<div class="home-contact_from">à partir de</div>
+<div class="home-contact_price">3<!-- --> <!-- -->200<!-- --> <!-- -->€</div>
+<div class="home-contact_meta">HT · 6 jours</div>
+<div aria-label="Ajouter Motion design au brief" class="home-contact_add">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4e888e95c96cee8cdb034_home-icon-plus.svg" loading="lazy" alt="Signe plus blanc épais centré sur un fond gris foncé." class="home-contact_add-icon"/>
+</div>
+</div>
+</div>
+<div data-offer="branding" class="home-contact_tile">
+<div class="home-contact_tile-inner">
+<div class="home-contact_cat is-build">Construire</div>
+<div class="home-contact_tile-name">Branding</div>
+<div class="home-contact_from">à partir de</div>
+<div class="home-contact_price">2<!-- --> <!-- -->200<!-- --> <!-- -->€</div>
+<div class="home-contact_meta">HT · 4 à 6 semaines</div>
+<div aria-label="Ajouter Branding au brief" class="home-contact_add">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4e888e95c96cee8cdb034_home-icon-plus.svg" loading="lazy" alt="Signe plus blanc épais centré sur un fond gris foncé." class="home-contact_add-icon"/>
+</div>
+</div>
+</div>
+<div data-offer="website" class="home-contact_tile">
+<div class="home-contact_tile-inner">
+<div class="home-contact_cat is-build">Construire</div>
+<div class="home-contact_tile-name">Website</div>
+<div class="home-contact_from">à partir de</div>
+<div class="home-contact_price">3<!-- --> <!-- -->800<!-- --> <!-- -->€</div>
+<div class="home-contact_meta">HT · 4 à 6 semaines</div>
+<div aria-label="Ajouter Website au brief" class="home-contact_add">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4e888e95c96cee8cdb034_home-icon-plus.svg" loading="lazy" alt="Signe plus blanc épais centré sur un fond gris foncé." class="home-contact_add-icon"/>
+</div>
+</div>
+</div>
+<div data-offer="ux" class="home-contact_tile">
+<div class="home-contact_tile-inner">
+<div class="home-contact_cat is-build">Construire</div>
+<div class="home-contact_tile-name">UX Product</div>
+<div class="home-contact_from">à partir de</div>
+<div class="home-contact_price">6<!-- --> <!-- -->300<!-- --> <!-- -->€</div>
+<div class="home-contact_meta">HT · 3 à 8 semaines</div>
+<div aria-label="Ajouter UX Product au brief" class="home-contact_add">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4e888e95c96cee8cdb034_home-icon-plus.svg" loading="lazy" alt="Signe plus blanc épais centré sur un fond gris foncé." class="home-contact_add-icon"/>
+</div>
+</div>
+</div>
+<div data-offer="studio" class="home-contact_tile">
+<div class="home-contact_tile-inner">
+<div class="home-contact_cat is-run">Produire en continu</div>
+<div class="home-contact_tile-name">Studio design</div>
+<div class="home-contact_from">à partir de</div>
+<div class="home-contact_price">1<!-- --> <!-- -->900<!-- --> <!-- -->€ / mois</div>
+<div class="home-contact_meta">HT · 25<!-- --> <!-- -->h par mois</div>
+<div aria-label="Ajouter Studio design au brief" class="home-contact_add">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4e888e95c96cee8cdb034_home-icon-plus.svg" loading="lazy" alt="Signe plus blanc épais centré sur un fond gris foncé." class="home-contact_add-icon"/>
+</div>
+</div>
+</div>
+<div data-offer="oneday" class="home-contact_tile">
+<div class="home-contact_tile-inner">
+<div class="home-contact_cat is-run">Produire en continu</div>
+<div class="home-contact_tile-name">1-day</div>
+<div class="home-contact_from">à partir de</div>
+<div class="home-contact_price">690<!-- --> <!-- -->€ / jour</div>
+<div class="home-contact_meta">HT · 3 jours min. par mois</div>
+<div aria-label="Ajouter 1-day au brief" class="home-contact_add">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4e888e95c96cee8cdb034_home-icon-plus.svg" loading="lazy" alt="Signe plus blanc épais centré sur un fond gris foncé." class="home-contact_add-icon"/>
+</div>
+</div>
+</div>
+</div>
+<div class="home-contact_fade">
+</div>
+</div>
+<div class="home-contact_bar">
+<a data-brief-compose="" href="#contact" class="home-button is-gradient w-inline-block">
+<div class="home-button_text">Composer mon brief</div>
+<div class="home-button_line">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f8520b836dfebfa92f3_icon-arrow-white.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+<div class="home-contact_arrows">
+<div tabindex="0" aria-label="Offre précédente" role="button" class="home-contact_arrow is-prev">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4e88827313a861ddc6130_home-icon-arrow-left.svg" loading="lazy" alt="Flèche blanche pointant vers la gauche sur un fond sombre." class="home-contact_arrow-icon"/>
+</div>
+<div tabindex="0" aria-label="Offre suivante" role="button" class="home-contact_arrow is-next">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4e8887974bf059852210e_home-icon-arrow-right-dark.svg" loading="lazy" alt="Flèche noire pointant vers la droite." class="home-contact_arrow-icon"/>
+</div>
+</div>
+</div>
+<div class="home-contact_cards">
+<div class="home-contact_card">
+<div class="home-contact_card-inner">
+<div data-calendly="https://calendly.com/hugoaskane/30min" class="home-contact_cal">
+<div class="home-contact_cal-head">
+<div class="home-contact_cal-title">Appel découverte · 15 min</div>
+<div class="home-contact_month-nav">
+<div tabindex="0" aria-label="Mois précédent" role="button" class="home-contact_month-btn is-prev">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4e88827313a861ddc6130_home-icon-arrow-left.svg" loading="lazy" alt="Flèche blanche pointant vers la gauche sur un fond sombre." class="home-contact_month-icon"/>
+</div>
+<div tabindex="0" aria-label="Mois suivant" role="button" class="home-contact_month-btn is-next">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af4e88827313a861ddc6130_home-icon-arrow-left.svg" loading="lazy" alt="Flèche blanche pointant vers la gauche sur un fond sombre." class="home-contact_month-icon is-flip"/>
+</div>
+<div class="home-contact_month">Novembre 2026</div>
+</div>
+</div>
+<div class="home-contact_cal-body">
+<div class="home-contact_cal-grid">
+<div class="home-contact_week">
+<div class="home-contact_wd">L</div>
+<div class="home-contact_wd">M</div>
+<div class="home-contact_wd">M</div>
+<div class="home-contact_wd">J</div>
+<div class="home-contact_wd">V</div>
+<div class="home-contact_wd">S</div>
+<div class="home-contact_wd">D</div>
+</div>
+<div class="home-contact_days">
+<div class="home-contact_d is-void">
+</div>
+<div class="home-contact_d is-void">
+</div>
+<div class="home-contact_d is-void">
+</div>
+<div class="home-contact_d is-void">
+</div>
+<div class="home-contact_d is-void">
+</div>
+<div class="home-contact_d is-void">
+</div>
+<div class="home-contact_d">1</div>
+<div class="home-contact_d">2</div>
+<div class="home-contact_d">3</div>
+<div class="home-contact_d">4</div>
+<div class="home-contact_d">5</div>
+<div class="home-contact_d">6</div>
+<div class="home-contact_d">7</div>
+<div class="home-contact_d">8</div>
+<div class="home-contact_d">9</div>
+<div class="home-contact_d">10</div>
+<div class="home-contact_d">11</div>
+<div class="home-contact_d is-on">12</div>
+<div class="home-contact_d is-on">13</div>
+<div class="home-contact_d">14</div>
+<div class="home-contact_d">15</div>
+<div class="home-contact_d is-on">16</div>
+<div class="home-contact_d is-sel">17</div>
+<div class="home-contact_d is-on">18</div>
+<div class="home-contact_d is-on">19</div>
+<div class="home-contact_d is-on">20</div>
+<div class="home-contact_d">21</div>
+<div class="home-contact_d">22</div>
+<div class="home-contact_d is-on">23</div>
+<div class="home-contact_d is-on">24</div>
+<div class="home-contact_d is-on">25</div>
+<div class="home-contact_d is-on">26</div>
+<div class="home-contact_d is-on">27</div>
+<div class="home-contact_d">28</div>
+<div class="home-contact_d">29</div>
+<div class="home-contact_d is-on">30</div>
+</div>
+</div>
+<div class="home-contact_side">
+<div class="home-contact_day-label">Mardi 17 novembre</div>
+<div class="home-contact_slots">
+<div class="home-contact_slot">09:30</div>
+<div class="home-contact_slot is-sel">11:00</div>
+<div class="home-contact_slot">14:00</div>
+<div class="home-contact_slot">16:30</div>
+</div>
+</div>
+</div>
+<div class="home-contact_cal-foot">
+<p class="home-contact_note">Les services ajoutés à votre brief arrivent avec la réservation.</p>
+<a href="#contact" class="home-offers_button is-light w-inline-block">
+<div class="home-button_text">Confirmer 11:00</div>
+<div class="home-button_line is-dark">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f85602df3af968fc5bb_icon-arrow-dark.svg" loading="lazy" alt="Flèche noire pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="home-contact_card is-form">
+<div class="home-contact_card-inner">
+<div class="home-contact_form w-form">
+<form id="wf-form-Contact-home" name="wf-form-Contact-home" data-name="Contact home" method="get" data-wf-page-id="6af47f5e4d9e3fdd7b395f80" data-wf-element-id="50265c4e-5bab-69f0-6aa3-1a39fd1ad32c" data-turnstile-sitekey="0x4AAAAAAAQTptj2So4dx43e" data-wf-turnstile-reset="true">
+<div class="home-contact_fields">
+<div class="home-contact_field">
+<label for="contact-nom" class="home-contact_label">Nom Prénom</label>
+<input class="home-contact_input w-input" autocomplete="name" maxlength="256" name="Nom" data-name="Nom" placeholder="Example text" type="text" id="contact-nom" required=""/>
+</div>
+<div class="home-contact_field">
+<label for="contact-email" class="home-contact_label">Mail</label>
+<input class="home-contact_input w-input" autocomplete="email" maxlength="256" name="Email" data-name="Email" placeholder="Example text" type="email" id="contact-email" required=""/>
+</div>
+<div class="home-contact_field">
+<label for="contact-entreprise" class="home-contact_label">Entreprise</label>
+<input class="home-contact_input w-input" autocomplete="organization" maxlength="256" name="Entreprise" data-name="Entreprise" placeholder="Example text" type="text" id="contact-entreprise"/>
+</div>
+<div class="home-contact_field">
+<label for="contact-tel" class="home-contact_label">Téléphone</label>
+<input class="home-contact_input w-input" autocomplete="tel" maxlength="256" name="Telephone" data-name="Telephone" placeholder="Example text" type="tel" id="contact-tel"/>
+</div>
+<div class="home-contact_field is-full">
+<label for="contact-message" class="home-contact_label">Votre message</label>
+<textarea placeholder="Parlez-nous de votre projet, de vos délais, de votre budget…" maxlength="5000" id="contact-message" name="Message" data-name="Message" class="home-contact_input is-area w-input">
+</textarea>
+</div>
+</div>
+<input class="home-contact_hidden w-input" maxlength="256" name="Brief" data-name="Brief" aria-hidden="true" placeholder="Example text" type="text" id="contact-brief" tabindex="-1"/>
+<div class="home-contact_form-foot">
+<p class="home-contact_legal">En envoyant votre message, vous acceptez les <a href="/mentions-legales" class="home-contact_legal-link">mentions légales</a>. Nous ne conservons que les données saisies ci-dessus.</p>
+<input type="submit" data-wait="Envoi…" class="home-contact_submit w-button" value="Envoyer"/>
+</div>
+</form>
+<div class="w-form-done">
+<div class="home-contact_msg">Merci, c’est bien reçu. On revient vers vous sous 24<!-- --> <!-- -->h ouvrées.</div>
+</div>
+<div class="w-form-fail">
+<div class="home-contact_msg">L’envoi n’a pas abouti. Réessayez dans un instant.</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="home-contact_ref">
+<div class="home-contact_ref-inner">
+<div class="home-contact_ref-text">
+<p class="home-contact_ref-title">Présentez-nous des <span class="home-contact_ref-em">clients</span>, on vous reverse 10<!-- --> <!-- -->% pour chaque mission signée.</p>
+<p class="home-contact_ref-sub">Pour chaque personne présentée qui devient cliente.</p>
+</div>
+<a data-referral="" href="#contact" class="home-contact_ref-btn w-inline-block">
+<div class="home-button_text">J’ai quelqu’un à présenter<!-- --> <!-- -->!</div>
+<div class="home-button_line">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f8520b836dfebfa92f3_icon-arrow-white.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="home-footer_component">
+<div class="home-footer_top">
+<div class="home-footer_intro">
+<h2 class="home-footer_title">Une idée qui traîne ?<span class="home-footer_title-em">On la taille.</span>
+</h2>
+<p class="home-footer_text">Studio de design augmenté basé à Lille. Brand <!-- -->&amp;<!-- --> web, UX et motion design pour les startups B2B.</p>
+<div class="home-footer_cta">
+<a href="#contact" class="home-button is-gradient w-inline-block">
+<div class="home-button_text">Réserver 15 minutes</div>
+<div class="home-button_line">
+</div>
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f8520b836dfebfa92f3_icon-arrow-white.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-button_icon"/>
+</a>
+</div>
+</div>
+<div class="home-footer_nav">
+<div class="home-footer_col">
+<p class="home-footer_label">Sur cette page</p>
+<div class="home-footer_links">
+<a href="#projets" class="home-footer_link">Projets</a>
+<a href="#offres" class="home-footer_link">Offres</a>
+<a href="#methode" class="home-footer_link">Méthode</a>
+<a href="#equipe" class="home-footer_link">Équipe</a>
+<a href="#temoignages" class="home-footer_link">Témoignages</a>
+</div>
+</div>
+<div class="home-footer_col">
+<p class="home-footer_label">Aller plus loin</p>
+<div class="home-footer_links">
+<a href="/projets" class="home-footer_link">Tous les projets</a>
+<a href="/offres" class="home-footer_link">Offres et tarifs</a>
+<a href="#contact" class="home-footer_link">Réserver un appel</a>
+</div>
+</div>
+</div>
+</div>
+<div class="home-footer_projects">
+<p class="home-footer_projects-label">Nos projets</p>
+<div class="home-footer_projects-wrap w-dyn-list">
+<div role="list" class="home-footer_projects-list w-dyn-items">
+<div role="listitem" class="w-dyn-item">
+<a id="Pour-aller-a-une-page-projet" data-slug="cyruss" href="#" class="home-footer_project-link">Cyruss</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a id="Pour-aller-a-une-page-projet" data-slug="formind" href="#" class="home-footer_project-link">Formind - Muniro</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a id="Pour-aller-a-une-page-projet" data-slug="gigi" href="#" class="home-footer_project-link">Gigi</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a id="Pour-aller-a-une-page-projet" data-slug="ileo" href="#" class="home-footer_project-link">iLeo</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a id="Pour-aller-a-une-page-projet" data-slug="joko" href="#" class="home-footer_project-link">Joko</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a id="Pour-aller-a-une-page-projet" data-slug="kali-bio-yr4bn" href="#" class="home-footer_project-link">Kali Bio</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a id="Pour-aller-a-une-page-projet" data-slug="lbdd" href="#" class="home-footer_project-link">Le Blog du Dirigeant</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a id="Pour-aller-a-une-page-projet" data-slug="paxity" href="#" class="home-footer_project-link">Paxity</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a id="Pour-aller-a-une-page-projet" data-slug="sifflet-data" href="#" class="home-footer_project-link">Sifflet Data</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a id="Pour-aller-a-une-page-projet" data-slug="supply" href="#" class="home-footer_project-link">SupplyOS</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a id="Pour-aller-a-une-page-projet" data-slug="tomorro" href="#" class="home-footer_project-link">Tomorro</a>
+</div>
+<div role="listitem" class="w-dyn-item">
+<a id="Pour-aller-a-une-page-projet" data-slug="verlinghem-immo" href="#" class="home-footer_project-link">Verlinghem Immo</a>
+</div>
+</div>
+</div>
+</div>
+<div aria-hidden="true" class="home-footer_mark">
+<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f8420b836dfebfa92df_askane-logo.svg" loading="lazy" alt="" class="home-footer_mark-img"/>
+<div class="home-footer_mark-hi">
+</div>
+</div>
+<div class="home-footer_bottom">
+<p class="home-footer_legal">© <span>2026</span> Askane Agency. Tous droits réservés.</p>
+<div class="home-footer_bottom-links">
+<a href="/mentions-legales" class="home-footer_small-link">Mentions légales</a>
+<a href="#hero" class="home-footer_small-link w-inline-block">Retour en haut<img src="https://cdn.prod.website-files.com/680a00c7aee7d8c715bdbde5/6af47f8520b836dfebfa92f3_icon-arrow-white.svg" loading="lazy" alt="Flèche blanche pointant vers le coin supérieur droit." class="home-footer_top-icon"/>
+</a>
+</div>
+</div>
+</footer>
+</div>
+<style>.menu-link{display:inline-block;font-weight:600;position:relative;overflow:hidden;text-decoration:none;white-space:nowrap}.menu-link .char{display:inline-block;transform:translateY(0);will-change:transform}</style>
+<style>html.sr-on{overflow:hidden}.sr-modal{position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;padding:clamp(16px,5vw,72px);background:rgba(11,10,13,.88);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);opacity:0;visibility:hidden;transition:opacity .5s cubic-bezier(.16,1,.3,1),visibility 0s linear .5s}.sr-modal.is-open{opacity:1;visibility:visible;transition:opacity .5s cubic-bezier(.16,1,.3,1),visibility 0s}.sr-frame{position:relative;width:min(100%,1440px,calc((100svh - 2 * clamp(16px,5vw,72px)) * 16 / 9));aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;box-shadow:0 40px 120px -40px rgba(255,106,26,.35),0 0 0 1px rgba(255,255,255,.08);clip-path:inset(8% 8% 8% 8% round 16px);transform:scale(.96);transition:clip-path .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}.sr-modal.is-open .sr-frame{clip-path:inset(0 0 0 0 round 16px);transform:none}.sr-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.sr-close{position:absolute;top:clamp(12px,2.5vw,28px);right:clamp(12px,2.5vw,28px);width:44px;height:44px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);cursor:pointer;transition:background-color .3s ease}.sr-close:hover{background:rgba(255,255,255,.2)}.sr-close:before,.sr-close:after{content:"";position:absolute;left:14px;top:21px;width:16px;height:1.5px;border-radius:2px;background:#f3f1ee;transform:rotate(45deg)}.sr-close:after{transform:rotate(-45deg)}.sr-close:focus-visible{outline:2px solid #ff6a1a;outline-offset:3px}@media (prefers-reduced-motion:reduce){.sr-modal,.sr-frame{transition:none}}@media (min-width:768px){.home-manifesto_text .home-word{opacity:.4}}</style>

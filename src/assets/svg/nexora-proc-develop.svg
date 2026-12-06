@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 202" fill="none">
+  <defs>
+    <linearGradient id="nxProcDevGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB27A"/>
+      <stop offset="50%" stop-color="#FF6A1A"/>
+      <stop offset="100%" stop-color="#FF2E7E"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="14" width="268" height="174" rx="12" fill="#141318" stroke="rgba(255,255,255,0.14)"/>
+  <text x="32" y="34" fill="#9A9896" font-family="Figtree, Arial, sans-serif" font-size="8" font-weight="600">ENGINEERING &amp; BUILD</text>
+
+  <rect data-n="module-1" x="32" y="50" width="70" height="54" rx="8" fill="#1C1B22" stroke="rgba(255,255,255,0.16)"/>
+  <text x="67" y="75" text-anchor="middle" fill="#F3F1EE" font-family="Figtree, Arial, sans-serif" font-size="7.5" font-weight="600">Frontend UI</text>
+  <rect x="44" y="84" width="46" height="5" rx="2.5" fill="#FF6A1A"/>
+
+  <rect data-n="module-2" x="115" y="50" width="70" height="54" rx="8" fill="#1C1B22" stroke="rgba(255,255,255,0.16)"/>
+  <text x="150" y="75" text-anchor="middle" fill="#F3F1EE" font-family="Figtree, Arial, sans-serif" font-size="7.5" font-weight="600">Logic &amp; APIs</text>
+  <rect x="127" y="84" width="46" height="5" rx="2.5" fill="#FFB27A"/>
+
+  <rect data-n="module-3" x="198" y="50" width="70" height="54" rx="8" fill="#1C1B22" stroke="rgba(255,255,255,0.16)"/>
+  <text x="233" y="75" text-anchor="middle" fill="#F3F1EE" font-family="Figtree, Arial, sans-serif" font-size="7.5" font-weight="600">CMS &amp; Data</text>
+  <rect x="210" y="84" width="46" height="5" rx="2.5" fill="#FF2E7E"/>
+
+  <path data-n="trace" d="M67 104V126H233V104" stroke="url(#nxProcDevGrad)" stroke-width="1.5" stroke-linecap="round"/>
+
+  <g data-n="qa-badge">
+    <rect x="64" y="138" width="172" height="32" rx="8" fill="#1A1920" stroke="url(#nxProcDevGrad)" stroke-width="1"/>
+    <text x="150" y="157" text-anchor="middle" fill="#F3F1EE" font-family="Figtree, Arial, sans-serif" font-size="8" font-weight="600">Clean Code · QA Verified</text>
+  </g>
+</svg>

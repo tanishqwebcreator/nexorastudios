@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="brAcc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB27A"/>
+      <stop offset="52%" stop-color="#FF6A1A"/>
+      <stop offset="100%" stop-color="#FF2E7E"/>
+    </linearGradient>
+    <radialGradient id="brGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FF6A1A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B0A0D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#0E0D11"/>
+  <rect width="1200" height="900" fill="url(#brGlow)"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <line x1="120" y1="0" x2="120" y2="900"/>
+    <line x1="420" y1="0" x2="420" y2="900"/>
+    <line x1="780" y1="0" x2="780" y2="900"/>
+    <line x1="1080" y1="0" x2="1080" y2="900"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="450" x2="1200" y2="450"/>
+    <line x1="0" y1="720" x2="1200" y2="720"/>
+  </g>
+  <rect x="140" y="140" width="440" height="620" rx="20" fill="#141318" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <circle cx="360" cy="360" r="110" stroke="url(#brAcc)" stroke-width="2" stroke-dasharray="6 6"/>
+  <path d="M295 415V305L360 375L425 305V415" stroke="url(#brAcc)" stroke-width="10" stroke-linecap="square"/>
+  <text x="190" y="545" fill="#F3F1EE" font-family="Figtree, Arial, sans-serif" font-size="38" font-weight="600">Monolith Brand System</text>
+  <text x="190" y="592" fill="#8E8B92" font-family="Figtree, Arial, sans-serif" font-size="20">Identity · Color Grammar · Type Scale</text>
+  <rect x="190" y="638" width="90" height="62" rx="10" fill="#0B0A0D" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <rect x="296" y="638" width="90" height="62" rx="10" fill="#F3F1EE"/>
+  <rect x="402" y="638" width="90" height="62" rx="10" fill="url(#brAcc)"/>
+
+  <rect x="620" y="140" width="440" height="292" rx="20" fill="#141318" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="665" y="255" fill="#F3F1EE" font-family="Figtree, Arial, sans-serif" font-size="110" font-weight="600">Aa</text>
+  <text x="835" y="255" fill="url(#brAcc)" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="116">Bb</text>
+  <text x="665" y="340" fill="#8E8B92" font-family="Figtree, Arial, sans-serif" font-size="22">Editorial Serif + Geometric Display</text>
+  <text x="665" y="376" fill="#5D5A62" font-family="Figtree, Arial, sans-serif" font-size="17">Grid 1.618 · Balance &amp; Visual Restraint</text>
+
+  <rect x="620" y="468" width="440" height="292" rx="20" fill="#141318" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="665" y="534" fill="#FF8954" font-family="Figtree, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="2">BRAND GUIDELINES</text>
+  <rect x="665" y="566" width="350" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.18"/>
+  <rect x="665" y="598" width="275" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.1"/>
+  <rect x="665" y="650" width="160" height="58" rx="10" fill="#1D1B22" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <rect x="845" y="650" width="170" height="58" rx="10" fill="url(#brAcc)"/>
+</svg>

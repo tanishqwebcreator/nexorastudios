@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 202" fill="none">
+  <defs>
+    <linearGradient id="nxProcDiscGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB27A"/>
+      <stop offset="50%" stop-color="#FF6A1A"/>
+      <stop offset="100%" stop-color="#FF2E7E"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="14" width="268" height="174" rx="12" fill="#141318" stroke="rgba(255,255,255,0.14)"/>
+  <text x="32" y="34" fill="#9A9896" font-family="Figtree, Arial, sans-serif" font-size="8" font-weight="600">DISCOVERY &amp; STRATEGY</text>
+  <text data-n="minuteur" x="268" y="34" text-anchor="end" fill="#FFB27A" font-family="Figtree, Arial, sans-serif" font-size="8" font-weight="600">PHASE 01</text>
+
+  <g data-n="vous">
+    <rect x="32" y="48" width="96" height="44" rx="8" fill="#1C1B22" stroke="rgba(255,255,255,0.12)"/>
+    <text x="42" y="64" fill="#F3F1EE" font-family="Figtree, Arial, sans-serif" font-size="7.5" font-weight="600">Business Goals</text>
+    <rect data-n="onde-1" x="42" y="74" width="3" height="8" rx="1.5" fill="#FF6A1A"/>
+    <rect data-n="onde-2" x="48" y="71" width="3" height="14" rx="1.5" fill="#FFB27A"/>
+    <rect data-n="onde-3" x="54" y="69" width="3" height="18" rx="1.5" fill="#FF2E7E"/>
+    <rect data-n="onde-4" x="60" y="73" width="3" height="10" rx="1.5" fill="#FF6A1A"/>
+    <rect data-n="onde-5" x="66" y="70" width="3" height="16" rx="1.5" fill="#FFB27A"/>
+    <rect data-n="onde-6" x="72" y="74" width="3" height="8" rx="1.5" fill="#FF6A1A"/>
+  </g>
+
+  <g>
+    <g data-n="point-1">
+      <rect x="142" y="48" width="126" height="24" rx="6" fill="#1C1B22" stroke="rgba(255,255,255,0.1)"/>
+      <text x="154" y="63" fill="#F3F1EE" font-family="Figtree, Arial, sans-serif" font-size="7.5">Market &amp; Audience</text>
+      <circle data-n="coche-1" cx="254" cy="60" r="5" fill="url(#nxProcDiscGrad)"/>
+    </g>
+    <g data-n="point-2">
+      <rect x="142" y="78" width="126" height="24" rx="6" fill="#1C1B22" stroke="rgba(255,255,255,0.1)"/>
+      <text x="154" y="93" fill="#F3F1EE" font-family="Figtree, Arial, sans-serif" font-size="7.5">Information Architecture</text>
+      <circle data-n="coche-2" cx="254" cy="90" r="5" fill="url(#nxProcDiscGrad)"/>
+    </g>
+    <g data-n="point-3">
+      <rect x="142" y="108" width="126" height="24" rx="6" fill="#1C1B22" stroke="rgba(255,255,255,0.1)"/>
+      <text x="154" y="123" fill="#F3F1EE" font-family="Figtree, Arial, sans-serif" font-size="7.5">Technical Requirements</text>
+      <circle data-n="coche-3" cx="254" cy="120" r="5" fill="url(#nxProcDiscGrad)"/>
+    </g>
+    <g data-n="point-4">
+      <rect x="142" y="138" width="126" height="24" rx="6" fill="#1C1B22" stroke="rgba(255,255,255,0.1)"/>
+      <text x="154" y="153" fill="#F3F1EE" font-family="Figtree, Arial, sans-serif" font-size="7.5">Delivery Roadmap</text>
+      <circle data-n="coche-4" cx="254" cy="150" r="5" fill="url(#nxProcDiscGrad)"/>
+    </g>
+  </g>
+</svg>

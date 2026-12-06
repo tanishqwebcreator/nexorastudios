@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 240" fill="none">
+  <defs>
+    <linearGradient id="nxDesGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB27A"/>
+      <stop offset="50%" stop-color="#FF6A1A"/>
+      <stop offset="100%" stop-color="#FF2E7E"/>
+    </linearGradient>
+  </defs>
+  <g data-n="root">
+    <g data-n="page-arriere" opacity="0.55">
+      <rect x="26" y="34" width="184" height="156" rx="12" fill="#16151A" stroke="rgba(255,255,255,0.1)"/>
+    </g>
+
+    <rect x="42" y="24" width="212" height="168" rx="14" fill="#131217" stroke="rgba(255,255,255,0.16)"/>
+    <text x="58" y="42" fill="#9A9896" font-family="Figtree, Arial, sans-serif" font-size="7.5" font-weight="600">UI SYSTEM / ARTBOARD</text>
+
+    <rect data-n="titre-ligne-1" x="58" y="56" width="114" height="11" rx="3" fill="#F3F1EE"/>
+    <rect data-n="titre-ligne-2" x="58" y="73" width="90" height="11" rx="3" fill="url(#nxDesGrad)"/>
+    <rect x="58" y="92" width="124" height="5" rx="2.5" fill="rgba(255,255,255,0.3)"/>
+    <rect x="58" y="102" width="98" height="5" rx="2.5" fill="rgba(255,255,255,0.2)"/>
+
+    <g data-n="cta">
+      <rect x="58" y="118" width="66" height="20" rx="6" fill="url(#nxDesGrad)"/>
+      <text x="91" y="131" text-anchor="middle" fill="#FFFFFF" font-family="Figtree, Arial, sans-serif" font-size="7.5" font-weight="600">Prototype</text>
+    </g>
+
+    <g data-n="visuel-hero">
+      <rect x="148" y="114" width="90" height="62" rx="10" fill="#1B1A21" stroke="rgba(255,255,255,0.14)"/>
+      <circle data-n="forme-1" cx="174" cy="144" r="14" fill="url(#nxDesGrad)" fill-opacity="0.35" stroke="url(#nxDesGrad)"/>
+      <rect data-n="forme-2" x="192" y="130" width="22" height="22" rx="5" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.4)"/>
+      <polygon data-n="forme-3" points="212,158 225,134 234,158" fill="none" stroke="#FFB27A" stroke-width="1.2"/>
+    </g>
+
+    <g data-n="carte-a-b-test">
+      <rect x="218" y="20" width="102" height="68" rx="12" fill="#18171D" stroke="rgba(255,255,255,0.18)"/>
+      <g data-n="variante-b">
+        <rect x="228" y="30" width="44" height="14" rx="4" fill="rgba(255,106,26,0.2)" stroke="#FF6A1A" stroke-width="0.8"/>
+        <text x="250" y="39.5" text-anchor="middle" fill="#FFB27A" font-family="Figtree, Arial, sans-serif" font-size="7" font-weight="600">Layout B</text>
+      </g>
+      <circle data-n="coche" cx="298" cy="37" r="7" fill="#FF6A1A"/>
+      <rect data-n="jauge" x="228" y="56" width="82" height="6" rx="3" fill="url(#nxDesGrad)"/>
+      <text x="228" y="76" fill="#9A9896" font-family="Figtree, Arial, sans-serif" font-size="7">Hierarchy &amp; Contrast</text>
+    </g>
+
+    <g data-n="carte-conversions">
+      <rect x="192" y="156" width="128" height="64" rx="12" fill="#18171D" stroke="rgba(255,255,255,0.18)"/>
+      <text x="204" y="173" fill="#9A9896" font-family="Figtree, Arial, sans-serif" font-size="7" font-weight="600">EXPERIENCE FLOW</text>
+      <g data-n="courbe">
+        <path data-n="vector-4" d="M204 206 C225 204, 240 190, 265 186 C285 182, 296 175, 308 172" stroke="url(#nxDesGrad)" stroke-width="2" stroke-linecap="round"/>
+        <path data-n="vector-3" d="M204 206 C225 204, 240 190, 265 186 C285 182, 296 175, 308 172 L308 212 L204 212 Z" fill="url(#nxDesGrad)" fill-opacity="0.16"/>
+        <circle data-n="vector-5" cx="308" cy="172" r="3.5" fill="#FFFFFF" stroke="#FF6A1A" stroke-width="1.5"/>
+      </g>
+    </g>
+
+    <g data-n="clic-ondes" opacity="0">
+      <circle cx="91" cy="128" r="10" stroke="#FF6A1A"/>
+    </g>
+
+    <g data-n="curseur" transform="translate(88, 126)">
+      <path d="M0 0L11 7.5L6 9.2L3.5 14L0 0Z" fill="#FFFFFF" stroke="#0B0A0D" stroke-width="1.2" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

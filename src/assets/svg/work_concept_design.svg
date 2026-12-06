@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="dsAcc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFB27A"/>
+      <stop offset="50%" stop-color="#FF6A1A"/>
+      <stop offset="100%" stop-color="#FF2E7E"/>
+    </linearGradient>
+    <radialGradient id="dsGlow" cx="65%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#FF2E7E" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0B0A0D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#0B0A0D"/>
+  <rect width="1200" height="900" fill="url(#dsGlow)"/>
+  <rect x="110" y="110" width="980" height="680" rx="22" fill="#141317" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <line x1="110" y1="186" x2="1090" y2="186" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <circle cx="158" cy="148" r="7" fill="#FF6A1A"/>
+  <circle cx="184" cy="148" r="7" fill="#FFFFFF" fill-opacity="0.22"/>
+  <circle cx="210" cy="148" r="7" fill="#FFFFFF" fill-opacity="0.22"/>
+  <rect x="460" y="136" width="280" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.06"/>
+
+  <text x="175" y="295" fill="#FF8954" font-family="Figtree, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="2">DIGITAL DESIGN SYSTEM</text>
+  <text x="175" y="365" fill="#F3F1EE" font-family="Figtree, Arial, sans-serif" font-size="58" font-weight="600">Interactive Editorial</text>
+  <text x="175" y="425" fill="url(#dsAcc)" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="62">Product Architecture</text>
+
+  <rect x="175" y="476" width="265" height="244" rx="16" fill="#1A191F" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="205" y="528" fill="#8E8B92" font-family="Figtree, Arial, sans-serif" font-size="18">Tokens</text>
+  <rect x="205" y="556" width="180" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.22"/>
+  <rect x="205" y="586" width="135" height="12" rx="6" fill="url(#dsAcc)"/>
+  <rect x="205" y="616" width="160" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.12"/>
+  <rect x="205" y="660" width="96" height="32" rx="8" fill="url(#dsAcc)"/>
+
+  <rect x="470" y="476" width="555" height="244" rx="16" fill="#1A191F" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <path d="M520 675 C 610 660, 645 550, 745 565 C 835 578, 895 505, 975 498" stroke="url(#dsAcc)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="745" cy="565" r="8" fill="#F3F1EE"/>
+  <circle cx="975" cy="498" r="9" fill="#FF2E7E"/>
+  <text x="520" y="528" fill="#F3F1EE" font-family="Figtree, Arial, sans-serif" font-size="22" font-weight="600">Micro-Interaction &amp; Motion Prototype</text>
+</svg>

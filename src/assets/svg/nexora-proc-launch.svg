@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 202" fill="none">
+  <defs>
+    <linearGradient id="nxProcLnGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFB27A"/>
+      <stop offset="50%" stop-color="#FF6A1A"/>
+      <stop offset="100%" stop-color="#FF2E7E"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="14" width="268" height="174" rx="12" fill="#141318" stroke="rgba(255,255,255,0.14)"/>
+
+  <g data-n="en-ligne">
+    <rect x="32" y="28" width="102" height="20" rx="10" fill="rgba(255,106,26,0.18)" stroke="#FF6A1A" stroke-width="0.9"/>
+    <circle cx="44" cy="38" r="3" fill="#FF6A1A"/>
+    <text x="53" y="40.5" fill="#F3F1EE" font-family="Figtree, Arial, sans-serif" font-size="7.5" font-weight="600">Live Deployment</text>
+  </g>
+
+  <text x="268" y="40.5" text-anchor="end" fill="#9A9896" font-family="Figtree, Arial, sans-serif" font-size="7.5" font-weight="600">SCALE READY</text>
+
+  <path data-n="aire" d="M36 146 C76 144, 118 118, 162 104 C204 90, 234 72, 264 62 L264 152 L36 152 Z" fill="url(#nxProcLnGrad)" fill-opacity="0.16"/>
+  <path data-n="courbe" d="M36 146 C76 144, 118 118, 162 104 C204 90, 234 72, 264 62" stroke="url(#nxProcLnGrad)" stroke-width="2.2" stroke-linecap="round"/>
+  <circle data-n="point" cx="264" cy="62" r="4.5" fill="#FFFFFF" stroke="#FF6A1A" stroke-width="2"/>
+
+  <g data-n="retours">
+    <rect x="32" y="156" width="236" height="22" rx="6" fill="#1C1B22" stroke="rgba(255,255,255,0.1)"/>
+    <text x="44" y="170" fill="#9A9896" font-family="Figtree, Arial, sans-serif" font-size="7.5">Continuous Optimization &amp; Growth Support</text>
+    <text data-n="nombre" x="256" y="170" text-anchor="end" fill="#FFB27A" font-family="Figtree, Arial, sans-serif" font-size="7.5" font-weight="600">V1.0 Live</text>
+  </g>
+
+  <g data-n="curseur" transform="translate(220, 146)">
+    <path d="M0 0L10 7L5.5 8.5L3 13L0 0Z" fill="#FFFFFF" stroke="#0B0A0D" stroke-width="1"/>
+  </g>
+</svg>
